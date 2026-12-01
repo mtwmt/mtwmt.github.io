@@ -121,8 +121,18 @@ const shareImage = new URL("/og-image.jpg", Astro.site);
       ></div>
       <MiniMap />
       <GameControls />
-      <p class="pointer-events-none absolute right-9 bottom-4 left-9 m-0 flex justify-between text-4xs tracking-widest text-paper/65 compact:right-5.5 compact:left-5.5 touch:bottom-[max(15px,env(safe-area-inset-bottom))] touch:text-6xs touch:tracking-wide">
-        EXPLORE AT YOUR OWN PACE{" "}
+      <p class="pointer-events-none absolute right-9 bottom-4 left-9 z-4 m-0 flex items-center justify-between gap-3 text-4xs tracking-widest text-paper/65 compact:right-5.5 compact:left-5.5 touch:bottom-[max(15px,env(safe-area-inset-bottom))] touch:text-6xs touch:tracking-wide">
+        <span class="flex items-center gap-2.5 touch:gap-1.5">
+          <span>EXPLORE AT YOUR OWN PACE</span>
+          <span aria-hidden="true">·</span>
+          <a
+            href="/privacy/"
+            data-astro-reload
+            class="pointer-events-auto -mx-1 -my-2 px-1 py-2 tracking-wide underline-offset-4 transition-colors hover:underline touch:text-5xs"
+          >
+            隱私權政策
+          </a>
+        </span>
         <span class="tracking-wide touch:text-5xs">© {new Date().getFullYear()} Mandy</span>
       </p>
       <noscript>
@@ -130,6 +140,7 @@ const shareImage = new URL("/og-image.jpg", Astro.site);
           <h2>Mandy</h2>
           <p>探索需要 JavaScript，你也可以直接開啟內容。</p>
           <a href="/blog/page/1/">閱讀筆記</a>
+          <a href="/privacy/">隱私權政策</a>
           {projects.map((p) => (
             <a href={p.href}>{p.title}</a>
           ))}

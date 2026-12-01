@@ -1,0 +1,50 @@
+---
+import NotesLayout from "../layouts/NotesLayout.astro";
+import { privacyPage } from "../data/privacyPage";
+---
+
+<NotesLayout title={privacyPage.title} description={privacyPage.description}>
+  <header class="mb-9 border-b border-note-line pb-7 sm:mb-10">
+    <h1 class="font-paper-serif text-3xl leading-relaxed font-medium sm:text-4xl">
+      {privacyPage.title}
+    </h1>
+    <p class="mt-2 text-xs text-note-muted">最後更新：{privacyPage.updatedAt}</p>
+  </header>
+
+  <article class="note-prose max-w-3xl">
+    <p>{privacyPage.intro}</p>
+
+    {privacyPage.sections.map((section) => (
+      <section class="mt-10">
+        <h2>{section.title}</h2>
+        {section.paragraphs?.map((paragraph) => (
+          <p>{paragraph}</p>
+        ))}
+        {section.items && (
+          <ul>
+            {section.items.map((item) => (
+              <li>
+                {item.label && <strong>{item.label}</strong>}
+                {item.parts.map((part) =>
+                  typeof part === "string" ? (
+                    part
+                  ) : (
+                    <a
+                      href={part.link.href}
+                      target={part.link.external ? "_blank" : undefined}
+                      rel={part.link.external ? "noopener noreferrer" : undefined}
+                      data-astro-reload={part.link.reload ? true : undefined}
+                    >
+                      {part.link.label}
+                      {part.link.external && <span class="sr-only">（另開新視窗）</span>}
+                    </a>
+                  ),
+                )}
+              </li>
+            ))}
+          </ul>
+        )}
+      </section>
+    ))}
+  </article>
+</NotesLayout>
