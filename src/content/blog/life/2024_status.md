@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: 2024 近況
 categories:
   - life

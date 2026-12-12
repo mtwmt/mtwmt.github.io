@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: css圓角概念
 categories:
   - css

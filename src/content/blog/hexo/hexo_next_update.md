@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: hexo：Next 主題更新
 categories:
   - Hexo

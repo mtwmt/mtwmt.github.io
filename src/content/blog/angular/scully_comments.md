@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: Scully 新增留言系統
 categories:
   - Scully

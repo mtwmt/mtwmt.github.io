@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: Angular HttpParams
 categories:
   - Angular

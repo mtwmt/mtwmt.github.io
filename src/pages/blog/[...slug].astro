@@ -33,6 +33,7 @@ const hasToc = headings.some((heading) => heading.depth === 2 || heading.depth =
 <NotesLayout
   title={post.data.title}
   description={getNoteExcerpt(post.body)}
+  noindex={post.data.noindex}
   article={{ headline: post.data.title, published: post.data.date, modified: post.data.update }}
 >
   <article>

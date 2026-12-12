@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: D3 長條圖繪製 ( Bar Chart )
 categories:
   - D3

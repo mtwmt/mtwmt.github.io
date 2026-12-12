@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: 修改api(json)參數名稱(大小寫)
 categories:
   - api

@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: vscode：Live Server 套件
 categories:
   - vscode

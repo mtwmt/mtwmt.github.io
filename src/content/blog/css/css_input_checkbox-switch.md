@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: 如何利用純 css 寫 switch 開關
 categories:
   - css

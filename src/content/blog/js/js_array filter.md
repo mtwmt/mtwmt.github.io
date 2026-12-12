@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: JS Array 過濾重覆值的幾種方式
 categories:
   - JavaScript

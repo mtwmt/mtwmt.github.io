@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: Hexo：Github 上傳佈署後 檔名大小寫問題
 categories:
   - Hexo

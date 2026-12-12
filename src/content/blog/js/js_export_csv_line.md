@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: JS 匯出 CSV 破版
 categories:
   - JavaScript

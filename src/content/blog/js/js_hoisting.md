@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: JS hoisting (變數提升)
 categories:
   - JavaScript
