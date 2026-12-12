@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: 初探 Typescript
 categories:
   - typescript

@@ -19,6 +19,8 @@ const blog = defineCollection({
       .string()
       .optional()
       .transform((str) => (str ? new Date(str) : undefined)),
+    // 內容太短的文章設 true：讀者照常看得到，但不給搜尋引擎收錄、不放進 sitemap。
+    noindex: z.boolean().optional(),
   }),
 });
 

@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: Angular 組件傳值
 categories:
   - Angular

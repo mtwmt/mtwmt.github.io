@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: 更改 ag-grid 資料欄位顯示 ( ag-grid component )
 categories:
   - agGrid

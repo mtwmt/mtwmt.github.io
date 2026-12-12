@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: Gulp：gulp-iconfont ( 將 svg 轉 iconfont 字型 )
 categories:
   - Gulp

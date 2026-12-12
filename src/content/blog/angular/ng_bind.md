@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: Angular 繫結方式
 categories:
   - Angular

@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: input chexcbox
 categories:
   - css

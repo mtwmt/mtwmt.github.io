@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: 使用 RXJS 取消 http request
 categories:
   - RxJS

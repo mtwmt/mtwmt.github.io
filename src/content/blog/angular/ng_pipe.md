@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: Angular Pipe (管道)
 categories:
   - Angular

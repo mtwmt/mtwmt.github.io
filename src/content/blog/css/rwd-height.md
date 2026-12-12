@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: rwd 自適應高度大小
 categories:
   - rwd

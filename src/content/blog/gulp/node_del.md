@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: Gulp：del
 categories:
   - Gulp

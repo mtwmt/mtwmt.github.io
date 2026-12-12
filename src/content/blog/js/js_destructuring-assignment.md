@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: JS 解構賦值
 categories:
   - JavaScript

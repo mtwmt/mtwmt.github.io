@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: 報價單產生器
 categories:
   - life

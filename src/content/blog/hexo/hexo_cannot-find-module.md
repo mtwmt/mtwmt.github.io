@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: hexo：Error:Cannot find module
 categories:
   - Hexo

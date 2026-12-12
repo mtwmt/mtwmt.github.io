@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: Gulp：gulp-file-include
 categories:
   - Gulp

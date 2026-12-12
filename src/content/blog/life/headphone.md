@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: DIY耳罩式耳機
 categories:
   - life

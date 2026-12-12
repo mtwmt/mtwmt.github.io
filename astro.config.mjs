@@ -25,10 +25,12 @@ const devOnlyPages = {
 // BaseHead 輸出的 article:modified_time（來自 frontmatter 的 update ?? date），
 // 不必在這裡再解析一次 Markdown。非文章頁沒有這個值，就不寫 lastmod。
 const distDir = new URL("./dist/", import.meta.url);
-function readModifiedTime(pageUrl) {
+function readPageHtml(pageUrl) {
   const file = new URL(`.${new URL(pageUrl).pathname}index.html`, distDir);
-  if (!existsSync(file)) return undefined;
-  const html = readFileSync(file, "utf8");
+  return existsSync(file) ? readFileSync(file, "utf8") : "";
+}
+function readModifiedTime(pageUrl) {
+  const html = readPageHtml(pageUrl);
   return html.match(/property="article:modified_time" content="([^"]+)"/)?.[1];
 }
 
@@ -64,7 +66,9 @@ export default defineConfig({
     sitemap({
       filter: (page) => {
         const { pathname } = new URL(page);
-        return !sitemapExcluded.some((path) => pathname.startsWith(path));
+        if (sitemapExcluded.some((path) => pathname.startsWith(path))) return false;
+        // frontmatter 設了 noindex 的文章，建置出來的頁面帶有 noindex。
+        return !readPageHtml(page).includes('<meta name="robots" content="noindex');
       },
       serialize: (item) => {
         const lastmod = readModifiedTime(item.url);

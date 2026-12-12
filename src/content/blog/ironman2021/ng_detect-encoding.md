@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: 使用 Angular 做檔案編碼檢測 (detect-encoding)
 categories:
   - Angular
