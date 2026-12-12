@@ -101,7 +101,7 @@ rowData = [
 
 ### columnDefs
 
-更多的 columnDefs 可觀看 [GIT 原始碼](https://github.com/ag-grid/ag-grid/blob/master/community-modules/core/src/ts/entities/colDef.ts#L75) 做挑選
+更多的 columnDefs 可觀看 GIT 原始碼 做挑選
 
 踩雷經驗：
 
@@ -146,7 +146,7 @@ https://www.ag-grid.com/javascript-grid-column-definitions/#default-column-defin
 
 ## Grid API
 
-[GIT 源碼](https://github.com/ag-grid/ag-grid/blob/master/community-modules/core/src/ts/gridApi.ts)
+GIT 源碼
 
 https://www.ag-grid.com/javascript-grid-api/
 

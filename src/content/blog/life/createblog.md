@@ -53,4 +53,4 @@ disqus:
 
 此時看看時間，天色已晚，也該睡了 明天還要上班><
 
-- 筆記 [hexo 插入圖片](https://yanyinhong.github.io/2017/05/02/How-to-insert-image-in-hexo-post/)
+- 筆記 hexo 插入圖片

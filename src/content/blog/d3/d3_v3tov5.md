@@ -151,4 +151,4 @@ d3.csv('file.csv').then(function (res) {
 參考資料：
 [4.x.x 发生了哪些改变](https://github.com/xswei/d3js_doc/blob/master/API_Reference/CHANGES.md)
 [D3.js 重大更新！ 4.0 版新鮮功能摘要整理](http://blog.infographics.tw/2016/02/d3-js-4-0-preview/)
-[D3: Data-Driven Documents](https://d3js.org.cn/introduce/)
+D3: Data-Driven Documents

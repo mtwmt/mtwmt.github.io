@@ -54,7 +54,7 @@ const suffix = this.dataset.sizing || '';
 //const suffix = this.getAttribute('data-sizing') || '';
 ```
 
-[MDN-HTMLElement.dataset](https://developer.mozilla.org/zh-TW/docs/Web/API/HTMLElement/dataset)
+[MDN-HTMLElement.dataset](https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement/dataset)
 [MDN-Element.getAttribute()](https://developer.mozilla.org/zh-CN/docs/Web/API/Element/getAttribute)
 
 > 使用`setProperty` 可以在 js 裡 把 css 屬性當做變數

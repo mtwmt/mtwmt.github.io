@@ -14,11 +14,11 @@ date: 2023/09/04
 
 首先，請確保你已經安裝了以下的工具和環境：
 
-- Node.js 和 npm：請確保你已經安裝了 Node.js 和 npm（Node Package Manager）。你可以在 Node.js 的官方網站（https://nodejs.org/）下載並安裝最新版本的 Node.js。
+- Node.js 和 npm：請確保你已經安裝了 Node.js 和 npm（Node Package Manager）。你可以在 Node.js 的官方網站（<https://nodejs.org/>）下載並安裝最新版本的 Node.js。
 
 - 使用 `Visual Studio Code (VSCode)` 作為你的開發工具。
 
-<!-- Node.js 和 npm：請確保你已經安裝了 Node.js 和 npm（Node Package Manager）。你可以在 Node.js 的官方網站（https://nodejs.org/）下載和安裝最新版本的 Node.js。
+<!-- Node.js 和 npm：請確保你已經安裝了 Node.js 和 npm（Node Package Manager）。你可以在 Node.js 的官方網站（<https://nodejs.org/>）下載和安裝最新版本的 Node.js。
 
 接下來使用 `vscode` 進行開發 -->
 

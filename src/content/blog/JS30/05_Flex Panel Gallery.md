@@ -109,7 +109,7 @@ panelsToArray.map(function (panel) {
 
 [使用 Array 的三個技巧](http://www.jstips.co/zh_tw/javascript/3-array-hacks/)
 
-[Element.classList](https://developer.mozilla.org/zh-TW/docs/Web/API/Element/classList)
+[Element.classList](https://developer.mozilla.org/en-US/docs/Web/API/Element/classList)
 
 [Array.prototype.includes()](https://developer.mozilla.org/zh-TW/docs/Web/JavaScript/Reference/Global_Objects/Array/includes)
 

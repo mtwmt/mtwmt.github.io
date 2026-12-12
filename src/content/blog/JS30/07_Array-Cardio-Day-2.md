@@ -45,7 +45,7 @@ const isAdult = people.some(
 ```
 
 只要有一人符合 就會回傳 ture
-[MDN-Array.prototype.some()](https://developer.mozilla.org/zh-TW/docs/Web/JavaScript/Reference/Global_Objects/Array/some)
+[MDN-Array.prototype.some()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/some)
 
 ## every
 
@@ -58,7 +58,7 @@ const allAdults = people.every(
 ```
 
 需要全部符合 才會回傳 true，否則會是 false
-[Array.prototype.every()](https://developer.mozilla.org/zh-TW/docs/Web/JavaScript/Reference/Global_Objects/Array/every)
+[Array.prototype.every()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/every)
 
 ## find(es6 新增的新函式)
 

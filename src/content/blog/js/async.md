@@ -118,5 +118,5 @@ combineLatest([fetchJewelery$, fetchElectronics$]).subscribe(
 ---
 
 參考連結：
-[async await 你真的用對了嗎？](https://iter01.com/557755.html)
-[Web 開發學習筆記 15 — 呼叫堆疊、同步與非同步、Promise、Async/Await、Conditional ternary operator](https://teagan-hsu.coderbridge.io/2021/01/03/javascript-async-promise/)
+async await 你真的用對了嗎？
+Web 開發學習筆記 15 — 呼叫堆疊、同步與非同步、Promise、Async/Await、Conditional ternary operator

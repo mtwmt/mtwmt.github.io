@@ -117,4 +117,4 @@ npm run preview       # 預覽建置結果
 
 `npm run dev` 會在背景常駐（`npx astro dev stop` 停止）。如果首頁突然顯示「3D 世界暫時無法載入」、console 出現 `504 (Outdated Optimize Dep)`，通常是安裝或移除套件後 Vite 的依賴快取過期：停止 dev server、刪除 `node_modules/.vite` 再重新啟動即可。
 
-`dist/`、`.astro/`、`node_modules/` 都是產物或依賴，不直接修改。`design/` 是本機視覺驗證資料，不納入 Git。舊網址 `/about` 由 `astro.config.mjs` 的 `redirects` 轉回首頁。
+`dist/`、`.astro/`、`node_modules/` 都是產物或依賴，不直接修改。`design/` 是本機視覺驗證資料，不納入 Git。`/about/` 是「關於我」的文字版頁面，內容與首頁面板共用資料檔。
