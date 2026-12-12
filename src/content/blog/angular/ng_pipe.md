@@ -10,7 +10,7 @@ date: 2020/05/03
 在 Angular 裡用來做一個簡單的數據轉換
 
 這次做的是數值對應 ASCII Table
-[對照表](https://www.cs.cmu.edu/~pattis/15-1XX/common/handouts/ascii.html)
+對照表
 
 在 terminal 裡鍵入
 

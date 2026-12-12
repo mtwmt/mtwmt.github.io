@@ -142,5 +142,5 @@ function css() {
 ### 參考文件
 
 - [https://www.npmjs.com/package/gulp.spritesmith](https://www.npmjs.com/package/gulp.spritesmith)
-- [https://www.w3ctrain.com/2015/12/09/generating-sprites-with-gulp/](https://www.w3ctrain.com/2015/12/09/generating-sprites-with-gulp/)
+- `https://www.w3ctrain.com/2015/12/09/generating-sprites-with-gulp/`（連結已失效）
 - [http://milkmidi.blogspot.tw/2017/04/gulp-spritesheet.html](http://milkmidi.blogspot.tw/2017/04/gulp-spritesheet.html)

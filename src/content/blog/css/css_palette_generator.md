@@ -153,7 +153,7 @@ $primary-palette: createPalette($primary-color);
 
 參考資料：
 [SASS-only Material Angular Palette generator](https://sparagino.it/2020/06/09/sass-only-material-angular-palette-generator/)
-[MATERIAL DESIGN](http://mcg.mbitson.com/)
+MATERIAL DESIGN
 
 ---
 

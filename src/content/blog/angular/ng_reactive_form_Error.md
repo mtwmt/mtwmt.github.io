@@ -95,5 +95,5 @@ export class DisableControlDirective implements OnChanges {
 
 資料來源：
 
-[Disabling Form Controls When Working With Reactive Forms in Angular](https://netbasal.com/disabling-form-controls-when-working-with-reactive-forms-in-angular-549dd7b42110)
+Disabling Form Controls When Working With Reactive Forms in Angular
 [Directives not working with FormControl after upgrading to Angular 9](https://stackoverflow.com/questions/60075561/directives-not-working-with-formcontrol-after-upgrading-to-angular-9)

@@ -69,7 +69,7 @@ export class ExternalUrlPipe implements PipeTransform {
 <a [href]="'../ithome/externalUrl' | externalUrl: {name: external}">外部網址</a>
 ```
 
-實際網址 => http://外部網址//ithome/externalUrl?name=external
+實際網址 => `http://外部網址//ithome/externalUrl?name=external`
 
 ---
 

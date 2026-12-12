@@ -122,5 +122,5 @@ svg
 
 ## D3 概念：
 
-[D3 資料綁定與更新](http://localhost:4000/d3/d3_databind/)
-[D3 序數比例尺 scaleBand](http://localhost:4000/d3/d3_scaleBand/)
+[D3 資料綁定與更新](/blog/d3/d3_databind/)
+[D3 序數比例尺 scaleBand](/blog/d3/d3_scaleband/)

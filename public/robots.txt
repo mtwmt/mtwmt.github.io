@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://mtwmt.com/sitemap-index.xml
+Sitemap: https://mtwmt.com/price-generator/sitemap.xml

@@ -72,7 +72,7 @@ var audio = document.querySelector('audio[data-key="' + e.keyCode + '"]');
   [HTML 5 影片/音效參考手冊](http://www.w3school.com.cn/tags/html_ref_audio_video_dom.asp)
 
 - 按下後 使對應的 div 加上`playing`樣式 產生 css 所寫好的特效
-  `classList` [Element.classList](https://developer.mozilla.org/zh-TW/docs/Web/API/Element/classList)
+  `classList` [Element.classList](https://developer.mozilla.org/en-US/docs/Web/API/Element/classList)
 
 ---
 
@@ -106,7 +106,7 @@ keys.forEach(function (key, val) {
 });
 ```
 
-`forEach` 可參照 [MDN-Array.prototype.forEach()](https://developer.mozilla.org/zh-TW/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach)
+`forEach` 可參照 [MDN-Array.prototype.forEach()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach)
 
 `transitionend` 效果結束後觸發 [MDN-transitionend](https://developer.mozilla.org/zh-CN/docs/Web/Events/transitionend)
 

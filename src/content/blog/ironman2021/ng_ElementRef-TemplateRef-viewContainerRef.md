@@ -116,6 +116,6 @@ export class TemplateComponent implements AfterViewInit {
 
 參考資料：
 
-[Exploring Angular DOM manipulation techniques using ViewContainerRef](https://indepth.dev/posts/1052/exploring-angular-dom-manipulation-techniques-using-viewcontainerref)
+Exploring Angular DOM manipulation techniques using ViewContainerRef
 
 [Angular 2 TemplateRef & ViewContainerRef](https://segmentfault.com/a/1190000008672478)

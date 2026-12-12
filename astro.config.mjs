@@ -39,9 +39,7 @@ const sitemapExcluded = ["/search/", "/yezi-check"];
 export default defineConfig({
   site: "https://mtwmt.com",
   prefetch: true,
-  // 關於我已整合進首頁小島的「關於我的小屋」面板；舊網址轉回首頁，避免外部連結變成 404。
   redirects: {
-    "/about": "/",
     // 筆記列表從第 1 頁開始；/blog 只負責轉址。
     "/blog": "/blog/page/1/",
   },

@@ -27,6 +27,6 @@ $.extend(true, a.aa, a, { b: 2 });
 
 #### 參考資料
 
-[http://www.css88.com/jqapi-1.9/jQuery.extend/](http://www.css88.com/jqapi-1.9/jQuery.extend/)
+`http://www.css88.com/jqapi-1.9/jQuery.extend/`（連結已失效）
 [http://www.runoob.com/jquery/misc-extend.html](http://www.runoob.com/jquery/misc-extend.html)
 [https://github.com/jquery/jquery/blob/master/src/core.js#L305](https://github.com/jquery/jquery/blob/master/src/core.js#L305)

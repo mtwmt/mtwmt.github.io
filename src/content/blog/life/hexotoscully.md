@@ -10,7 +10,7 @@ date: 2021/05/01
 
 ## 前情提要
 
-在這裡 https://mtwmt.github.io/angular/scully_install
+在[這裡](/blog/angular/scully_install/)
 
 因為這個契機，使得開始動手這一切，將原本使用 hexo 改用 Angular Scully 建置 Blog
 

@@ -50,7 +50,7 @@ date: 2018/11/25
 - Chinese (Traditional) Language Pack for Visual Studio Code `vscode 中文繁體包`
 - Vetur `Vue 的集大成工具，寫 Vue 必裝`
 - cdnjs `檢示>命令選擇區 找libraries 快速在編輯器內插入jquery之類的路徑`
-- [Live Server](//mtwmt.github.io/vscode_liveserver/) `網頁伺服器`
+- [Live Server](/blog/vscode/vscode_liveserver/) `網頁伺服器`
 
 ## 常用快捷鍵
 

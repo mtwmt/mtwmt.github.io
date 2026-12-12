@@ -13,13 +13,13 @@ date: 2023/09/15
 
 ## 使用 fetch()
 
-在 Astro 中，所有組件都可以訪問全局的 `fetch()` 函數，以向 API 發送 HTTP 請求，可以使用完整的 URL（例如 https://example.com/api）或者使用 Astro.url + "/api" 來構建 URL。
+在 Astro 中，所有組件都可以訪問全局的 `fetch()` 函數，以向 API 發送 HTTP 請求，可以使用完整的 URL（例如 `https://example.com/api`）或者使用 Astro.url + "/api" 來構建 URL。
 
 這裡我們使用 DummyJSON 來模擬資料，並且示範如何獲取資料並在 Astro 組件中使用。
 
 
 
-在 Astro 中，所有組件都可以在其組件腳本中訪問全局的 fetch() 函數，以使用完整的 URL（例如 https://example.com/api 或 Astro.url + "/api"）向 API 發送 HTTP 請求。
+在 Astro 中，所有組件都可以在其組件腳本中訪問全局的 fetch() 函數，以使用完整的 URL（例如 `https://example.com/api` 或 Astro.url + "/api"）向 API 發送 HTTP 請求。
 
 - 在 Astro 组件 script 中 使用 JS `async / await` 的優勢來得到資料
 - 將得到的資料作為參數傳遞給 Astro 的組件

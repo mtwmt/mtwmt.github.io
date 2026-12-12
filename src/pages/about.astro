@@ -1,0 +1,50 @@
+---
+import NotesLayout from "../layouts/NotesLayout.astro";
+import { about } from "../data/about";
+import { home, panels } from "../data/home";
+import { projects } from "../data/projects";
+
+// 文案全部沿用首頁的資料檔，修改一次兩邊同步。
+const title = "關於我";
+---
+
+<NotesLayout {title} description={home.description}>
+  <header class="mb-9 border-b border-note-line pb-7 sm:mb-10">
+    <h1 class="font-paper-serif text-3xl leading-relaxed font-medium sm:text-4xl">{title}</h1>
+    <p class="mt-2 text-xs text-note-muted">Mandy · {about.role}</p>
+  </header>
+
+  <article class="note-prose">
+    <p>{home.introduction.join("")}</p>
+    {about.introduction.map((paragraph) => (
+      <p>{paragraph}</p>
+    ))}
+
+    <h2>技能</h2>
+    <p>{about.skills.join("、")}</p>
+
+    <h2>{panels.projects.title}</h2>
+    <p>{panels.projects.description}</p>
+    <ul>
+      {projects.map((project) => (
+        <li>
+          <a href={project.href} data-astro-reload>
+            {project.title}
+          </a>
+          ：{project.description}
+        </li>
+      ))}
+    </ul>
+
+    <h2>{panels.notes.title}</h2>
+    <p>{panels.notes.description}</p>
+    <p>
+      <a href="/blog/page/1/">閱讀全部筆記</a>
+    </p>
+
+    <h2>聯絡方式</h2>
+    <p>
+      <a href="/contact/">{panels.contact.description}</a>
+    </p>
+  </article>
+</NotesLayout>

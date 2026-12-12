@@ -37,7 +37,7 @@ ng g library mandy-lib
 
 過程中，若是不能建立 component
 `Could not find an NgModule. Use the skip-import option to skip importing in NgModule.`
-可以參考這裡的解法 https://forum.angular.tw/t/topic/972/9
+可以參考這裡的解法 `https://forum.angular.tw/t/topic/972/9`（連結已失效）
 
 component 添加完後在 cmd 執行 `ng run build`
 
