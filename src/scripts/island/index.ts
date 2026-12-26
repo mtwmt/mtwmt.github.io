@@ -84,6 +84,13 @@ export function initIsland() {
     world.start();
   }
   startButton.addEventListener("click", start, { signal });
+  /**
+   * 用滑鼠或手指點按鈕後，焦點會留在按鈕上，世界會把按鈕上的按鍵都忽略，頁仔就走不動。
+   * 點完把焦點放回小島；鍵盤操作按鈕（detail 為 0）不處理，免得操作中的人被跳走。
+   */
+  function returnFocusAfterPointer(e: MouseEvent) {
+    if (started && e.detail > 0) stage.focus({ preventScroll: true });
+  }
   function travelTo(place: DestinationId) {
     if (!world) return;
     start();
@@ -112,7 +119,11 @@ export function initIsland() {
   });
   requireElement("#interact", HTMLButtonElement).addEventListener(
     "click",
-    () => world?.interact(),
+    (e) => {
+      // 先放回焦點：互動若開了視窗，關閉時會再自己處理焦點。
+      returnFocusAfterPointer(e);
+      world?.interact();
+    },
     { signal },
   );
   requireElement("#jump-button", HTMLButtonElement).addEventListener(
@@ -241,7 +252,8 @@ export function initIsland() {
     render(true);
     toggle.addEventListener(
       "click",
-      () => {
+      (e) => {
+        returnFocusAfterPointer(e);
         night = !night;
         try {
           localStorage.setItem("theme", night ? "dark" : "light");
