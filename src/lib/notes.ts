@@ -14,7 +14,8 @@ export function getNoteExcerpt(content: string | undefined): string {
     .replace(/^\s*#{1,6}\s+.*$/gm, " ")
     .replace(/^\s*([-*_])(?:\s*\1){2,}\s*$/gm, " ")
     .replace(/^\s*(?:[-+*]|\d+\.)\s+/gm, "")
-    .replace(/[*_`>#|~]/g, "")
+    .replace(/~~/g, "")
+    .replace(/[*_`>#|]/g, "")
     .replace(/\s+/g, " ")
     .trim()
     .slice(0, 130);
