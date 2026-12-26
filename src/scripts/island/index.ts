@@ -73,6 +73,11 @@ export function initIsland() {
   }
   function start() {
     if (!world) return;
+    // 已經開始逛之後，搖桿、跳躍等再次呼叫只把操作焦點放回小島，不重播開場鏡頭與揮手。
+    if (started) {
+      stage.focus({ preventScroll: true });
+      return;
+    }
     started = true;
     requireElement("#welcome", HTMLElement).classList.add("dismissed");
     shell.classList.add("playing");
