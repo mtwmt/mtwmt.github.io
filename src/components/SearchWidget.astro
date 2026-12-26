@@ -98,7 +98,12 @@ import { notes } from "../data/notes";
       const visibleYears = new Set<string>();
       for (const article of articles) {
         const title = article.dataset.searchTitle ?? "";
-        const matches = normalized.length > 0 && title.toLocaleLowerCase().includes(normalized);
+        const tags = article.dataset.searchTags ?? "";
+        // 標題或標籤符合都算；標籤只比對、不標示（結果裡本來就列出標籤）。
+        const matches =
+          normalized.length > 0 &&
+          (title.toLocaleLowerCase().includes(normalized) ||
+            tags.toLocaleLowerCase().includes(normalized));
         article.hidden = !matches;
         if (!matches) continue;
         count += 1;
@@ -118,6 +123,18 @@ import { notes } from "../data/notes";
         : `${search.title} | ${SITE_TITLE}`;
     }
 
+    // 把關鍵字記進網址，返回搜尋頁時才讀得回來。
+    // 只在送出與點結果時記，不在每個字都記：Safari 會限制 replaceState 的次數。
+    function rememberQuery(): void {
+      if (!input) return;
+      const url = new URL(location.href);
+      const query = input.value.trim();
+      if (query) url.searchParams.set("q", query);
+      else url.searchParams.delete("q");
+      // 保留 Astro 的 history state，返回搜尋頁時仍能還原已送出的關鍵字。
+      history.replaceState(history.state, "", url);
+    }
+
     input.value = (new URLSearchParams(location.search).get("q") ?? "").slice(0, input.maxLength);
     render();
     input.addEventListener("input", render, { signal: controller.signal });
@@ -125,13 +142,16 @@ import { notes } from "../data/notes";
       "submit",
       (event) => {
         event.preventDefault();
-        const url = new URL(location.href);
-        const query = input.value.trim();
-        if (query) url.searchParams.set("q", query);
-        else url.searchParams.delete("q");
-        // 保留 Astro 的 history state，返回搜尋頁時仍能還原已送出的關鍵字。
-        history.replaceState(history.state, "", url);
+        rememberQuery();
         render();
+      },
+      { signal: controller.signal },
+    );
+    // 點進搜尋結果的那一刻先記下關鍵字，再由瀏覽器或 Astro 換頁。
+    layout.addEventListener(
+      "click",
+      (event) => {
+        if (event.target instanceof Element && event.target.closest("a")) rememberQuery();
       },
       { signal: controller.signal },
     );

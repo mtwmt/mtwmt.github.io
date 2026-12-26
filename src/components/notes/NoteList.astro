@@ -47,6 +47,7 @@ let previousYear: number | undefined;
           )}
           <article
             data-search-title={searchable ? post.data.title : undefined}
+            data-search-tags={searchable ? (post.data.tags ?? []).join("|") : undefined}
             data-search-year={searchable ? String(year) : undefined}
             class="grid grid-cols-[3rem_minmax(0,1fr)] gap-3 py-5 sm:grid-cols-[4.5rem_minmax(0,1fr)] sm:gap-4 sm:py-6"
           >
