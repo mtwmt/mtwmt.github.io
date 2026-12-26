@@ -127,12 +127,17 @@ import { contactPage } from "../data/contactPage";
       data.set("formKey", contact.formKey);
 
       try {
-        // 機器人一樣顯示成功，但不真的送出，避免牠換方式重試。
-        if (!looksLikeBot) {
+        if (looksLikeBot) {
+          // 瀏覽器或密碼工具可能幫真人填了蜜罐，或打字太快：不寄出，也不能說「已收到」。
+          // 保留對方打的內容，只清空蜜罐，再按一次才送得出去。
+          const honeypot = form.elements.namedItem("website");
+          if (honeypot instanceof HTMLInputElement) honeypot.value = "";
+          status.textContent = form.dataset.failureLabel ?? "";
+        } else {
           await fetch(contact.formEndpoint, { method: "POST", body: data });
+          status.textContent = form.dataset.successLabel ?? "";
+          form.reset();
         }
-        status.textContent = form.dataset.successLabel ?? "";
-        form.reset();
       } catch (error) {
         console.error("聯絡表單送出失敗：", error);
         status.textContent = form.dataset.failureLabel ?? "";
