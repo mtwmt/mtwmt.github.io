@@ -35,7 +35,7 @@ function readModifiedTime(pageUrl) {
 }
 
 // 設了 noindex 的頁面不放進 sitemap，避免給搜尋引擎互相矛盾的訊號。
-const sitemapExcluded = ["/search/", "/yezi-check"];
+const sitemapExcluded = ["/blog/", "/search/", "/yezi-check"];
 
 // https://astro.build/config
 export default defineConfig({

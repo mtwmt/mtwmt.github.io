@@ -24,7 +24,12 @@ const {
 <!doctype html>
 <html lang="zh-Hant" class="notes-page">
   <head>
-    <BaseHead title={`${title} | ${SITE_TITLE}`} {description} {noindex} {article} />
+    <BaseHead
+      title={`${title} | ${SITE_TITLE}`}
+      {description}
+      noindex={noindex || Astro.url.pathname.startsWith("/blog/")}
+      {article}
+    />
   </head>
   <body class="m-0 flex min-h-svh flex-col bg-note-paper font-paper-sans text-note-ink antialiased">
     <a
